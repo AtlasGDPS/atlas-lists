@@ -1,0 +1,20 @@
+{
+    "id": 7078,
+    "name": "Lord Sloppity",
+    "author": "Erika",
+    "creators": [
+        "Erika"
+    ],
+    "verifier": "Erika",
+    "verification": "https://youtu.be/q-h2HImJpfw",
+    "percentToQualify": 100,
+    "records": [
+        {
+            "user": "Placeholder",
+            "link": "https://youtube.com/watch?v=completion",
+            "percent": 100,
+            "hz": 60
+        }
+    ]
+
+}
