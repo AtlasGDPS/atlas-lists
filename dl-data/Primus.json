@@ -1,0 +1,20 @@
+{
+    "id": 6922,
+    "name": "Primus",
+    "author": "ThaSuperNova",
+    "creators": [
+        "ThaSuperNova"
+    ],
+    "verifier": "ThaSuperNova",
+    "verification": "https://youtu.be/Yz3dSPzglJA?si=xQrSTDwj2dMRJdak",
+    "percentToQualify": 100,
+    "records": [
+        {
+            "user": "Placeholder",
+            "link": "https://youtube.com/watch?v=completion",
+            "percent": 100,
+            "hz": 60
+        }
+    ]
+
+}
