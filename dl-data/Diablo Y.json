@@ -1,0 +1,20 @@
+{
+    "id": 7318,
+    "name": "Diablo Y",
+    "author": "jForcGD",
+    "creators": [
+        "jForcGD"
+    ],
+    "verifier": "Zunora",
+    "verification": "https://youtu.be/ryMVBQ4W34Q",
+    "percentToQualify": 100,
+    "records": [
+        {
+            "user": "Placeholder",
+            "link": "https://youtube.com/watch?v=completion",
+            "percent": 100,
+            "hz": 60
+        }
+    ]
+
+}
