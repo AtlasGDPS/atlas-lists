@@ -75,6 +75,12 @@
             "percent": 100,
             "hz": 120,
             "mobile": true
+      },
+      {
+            "user": "Maddler",
+            "link": "https://youtu.be/Q2dypRD4qy0",
+            "percent": 100,
+            "hz": 60
         }
     ]
 
